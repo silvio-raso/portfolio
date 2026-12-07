@@ -19,6 +19,7 @@ My MSc thesis and the projects from my MSc in Computer Engineering. Each reposit
 #### Machine learning & deep learning
 | | Project | Highlights | Stack |
 |---|---|---|---|
+| 🔒 | **graph-transformer-imdb-genres** | **Graph Transformer** that predicts the genre of 3,033 IMDb TV series from their plots and from the actors and directors they share; compared with a GCN and a plot-only network over 5 runs: 94.0% test accuracy, against 93.4% from the plot alone | DGL, PyTorch |
 | 🔒 | **conditional-ddpm** | Diffusion model that turns random noise into 64×64 faces with **5 controllable attributes** (bangs, eyeglasses, beard, smiling, young); conditional U-Net with self-attention, classifier-free guidance and EMA weights | PyTorch |
 | | **[negative-learning-anomaly-detection](https://github.com/codingsr-01/negative-learning-anomaly-detection)** | Autoencoders trained to **fail on known anomalies** (Negative Learning); a 450-run experimental study reaching ROC-AUC 0.80–0.99 with only 8 labelled anomalies | TensorFlow, Keras |
 | 🔒 | **covid-mortality-classifier** | COVID-19 mortality prediction on **1M patient records**: data cleaning, imputation and class balancing, then 15 classifiers and two neural networks compared | scikit-learn, XGBoost, Keras |
