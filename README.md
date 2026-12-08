@@ -2,7 +2,7 @@
 
 **PhD student at the University of Calabria**, where I also earned my MSc in Computer Engineering.
 
-[![Website](https://img.shields.io/badge/website-codingsr--01.github.io-1D68C7?logo=githubpages&logoColor=white)](https://codingsr-01.github.io)
+[![Website](https://img.shields.io/badge/website-silvio--raso.github.io-1D68C7?logo=githubpages&logoColor=white)](https://silvio-raso.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Silvio%20Raso-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/silvio-raso-4aa496339)
 [![Email](https://img.shields.io/badge/email-silvio.raso%40dimes.unical.it-555?logo=maildotru&logoColor=white)](mailto:silvio.raso@dimes.unical.it)
 
@@ -21,13 +21,13 @@ My MSc thesis and the projects from my MSc in Computer Engineering. Each reposit
 |---|---|---|---|
 | 🔒 | **graph-transformer-imdb-genres** | **Graph Transformer** that predicts the genre of 3,033 IMDb TV series from their plots and from the actors and directors they share; compared with a GCN and a plot-only network over 5 runs: 94.0% test accuracy, against 93.4% from the plot alone | DGL, PyTorch |
 | 🔒 | **conditional-ddpm** | Diffusion model that turns random noise into 64×64 faces with **5 controllable attributes** (bangs, eyeglasses, beard, smiling, young); conditional U-Net with self-attention, classifier-free guidance and EMA weights | PyTorch |
-| | **[negative-learning-anomaly-detection](https://github.com/codingsr-01/negative-learning-anomaly-detection)** | Autoencoders trained to **fail on known anomalies** (Negative Learning); a 450-run experimental study reaching ROC-AUC 0.80–0.99 with only 8 labelled anomalies | TensorFlow, Keras |
+| | **[negative-learning-anomaly-detection](https://github.com/silvio-raso/negative-learning-anomaly-detection)** | Autoencoders trained to **fail on known anomalies** (Negative Learning); a 450-run experimental study reaching ROC-AUC 0.80–0.99 with only 8 labelled anomalies | TensorFlow, Keras |
 | 🔒 | **covid-mortality-classifier** | COVID-19 mortality prediction on **1M patient records**: data cleaning, imputation and class balancing, then 15 classifiers and two neural networks compared | scikit-learn, XGBoost, Keras |
 
 #### Big data & distributed systems
 | | Project | Highlights | Stack |
 |---|---|---|---|
-| | **[p2p-file-sharing](https://github.com/codingsr-01/p2p-file-sharing)** | Peer-to-peer file sharing over **raw sockets and threads**: an index server tracks who is online, and every peer searches and downloads files directly from the others; deployed on Azure with one Docker container per node | Java, Docker |
+| | **[p2p-file-sharing](https://github.com/silvio-raso/p2p-file-sharing)** | Peer-to-peer file sharing over **raw sockets and threads**: an index server tracks who is online, and every peer searches and downloads files directly from the others; deployed on Azure with one Docker container per node | Java, Docker |
 | 🔒 | **harvey-tweets-spark** | Analytics and an interactive dashboard on **~3M Hurricane Harvey tweets**: activity over time, hashtags, AIDR crisis labels, VADER sentiment and MLlib classifiers | PySpark, Streamlit |
 
 #### High-performance computing
