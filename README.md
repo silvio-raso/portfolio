@@ -14,7 +14,7 @@ My MSc thesis and the projects from my MSc in Computer Engineering. Each reposit
 #### MSc thesis
 | | Project | Highlights | Stack |
 |---|---|---|---|
-| 🔒 | **graph-transformers-msc-thesis** | Four ways of combining **GNNs and Transformers** for node classification, on IMDb movie graphs and on ogbn-arxiv. **Later considerations** on the code, written after the thesis, are kept apart in a separate branch | PyTorch Geometric |
+| 🔒 | **graph-transformers-msc-thesis** | Four ways of combining **GNNs and Transformers** for node classification, on IMDb graphs of TV series and on ogbn-arxiv. **Later considerations** on the code and data, written after the thesis, are kept apart in a separate branch | PyTorch Geometric |
 
 #### Machine learning & deep learning
 | | Project | Highlights | Stack |
